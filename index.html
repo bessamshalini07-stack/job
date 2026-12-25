@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+&#x20; <meta charset="UTF-8">
+&#x20; <meta name="viewport" content="width=device-width, initial-scale=1">
+
+&#x20; <title>CareerConnect | Internship Portal</title>
+
+&#x20; <style>     * {       box-sizing: border-box;     }      body {       font-family: Arial, sans-serif;       margin: 0;       background: #f4f6fb;       color: #222;     }      header {       background: #243b80;       color: white;       padding: 25px 20px;       text-align: center;     }      header h1 {       margin: 0;       font-size: 30px;     }      header p {       margin-bottom: 0;       color: #dce5ff;     }      .container {       max-width: 900px;       margin: 30px auto;       padding: 0 20px;     }      .search-box {       width: 100%;       padding: 14px;       border: 1px solid #ddd;       border-radius: 8px;       font-size: 16px;       margin-bottom: 25px;     }      h2 {       color: #243b80;       margin-top: 30px;     }      ul {       padding: 0;     }      li {       list-style: none;       background: white;       padding: 20px;       margin: 15px 0;       border-radius: 10px;       border: 1px solid #e5e7eb;       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);       line-height: 1.8;     }      button {       background: #243b80;       color: white;       border: none;       padding: 9px 18px;       border-radius: 6px;       cursor: pointer;       font-size: 14px;       margin-left: 8px;     }      button:hover {       background: #162958;     }      #saved-jobs li {       border-left: 5px solid #16a36a;     }      footer {       text-align: center;       padding: 20px;       color: #777;       margin-top: 40px;     }      @media (max-width: 600px) {       header h1 {         font-size: 24px;       }        .container {         padding: 0 12px;       }        li {         padding: 15px;       }     }   </style>
+
+</head>
+
+<body>
+
+&#x20; <header>     <h1>CareerConnect</h1>     <p>Find Your Next Internship Opportunity</p>   </header>
+
+&#x20; <div class="container">
+
+```
+<h2>Explore Jobs</h2>
+
+<input
+  type="text"
+  id="search"
+  class="search-box"
+  placeholder="Search by job title, company or location..."
+>
+
+<ul id="jobs"></ul>
+
+<h2>⭐ Saved Jobs</h2>
+
+<ul id="saved-jobs"></ul>
+```
+
+&#x20; </div>
+
+&#x20; <footer>     © 2026 CareerConnect | Internship Job Portal   </footer>
+
+&#x20; <script type="module" src="./app.js"></script>
+
+</body>
+
+</html>
+
